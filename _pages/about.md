@@ -12,7 +12,7 @@ redirect_from:
 <div style="font-size: 0.8em; text-align: justify;">
 
 <p>
-Dr. Yujie Wu is currently an Assistant Professor (Ph.D. Supervisor) in the Department of Computing at The Hong Kong Polytechnic University. He received his Ph.D. from Tsinghua University in 2021 under the supervision of Prof. Luping Shi and Prof. Jun Zhu, and conducted postdoctoral research in the group of Prof. Wolfgang Maass in Austria (2021.10–2024.2).
+Dr. Yujie Wu is currently an  Assistant Professor (Ph.D. Supervisor) in the Department of Computing at The Hong Kong Polytechnic University. He received his Ph.D. from Tsinghua University in 2021 under the supervision of Prof. Luping Shi and Prof. Jun Zhu, and conducted postdoctoral research in the group of Prof. Wolfgang Maass in Austria (2021.10–2024.2).
 </p>
 
 <p>
@@ -20,7 +20,7 @@ His research lies at the intersection of <em>computational neuroscience</em> and
 </p>
 
 <p>
-His work has been published in leading journals and  conferences, including PNAS, Nature, Science Robotics, Nature Computational Science, Nature Communications, ICML, ICLR, AAAI, with more than 9,000 Google Scholar citations. His work also received several distinctions, such as cover papers (e.g., Nature, Sci. Robot.), ESI Top 1% Highly Cited Papers,  Best Paper Awards (e.g., TNNLs, J. Control Decis.) and Annual Recommended Papers (e.g., Nat. Comput. Sci.). Dr. Wu currently serves as an Associate Editor for Neurocomputing, Senior PC for several prestigious AI conferences, and Reviewer for Cell- and Nature-serials journals. He has been recognized as a Rising Star in Brain–Computer Intelligence in China (2025), the World’s Top 2% Most-Cited Scientists by Stanford University (2024-2026), Young BAAI Scholar (2026), the PolyU Presidential Young Scholar （2024）, Young Innovative Researcher Award (2026).
+His work has been published in leading journals and  conferences, including PNAS, Nature, Science Robotics, Nature Computational Science, Nature Communications, ICML, ICLR, AAAI, with more than 9,000 Google Scholar citations. His work also received several distinctions, such as cover papers (e.g., Nature, Sci. Robot.), ESI Top 1% Highly Cited Papers,  Best Paper Awards (e.g., TNNLs, J. Control Decis.) and Annual Recommended Papers (e.g., Nat. Comput. Sci.). Dr. Wu currently serves as an Associate Editor for Neurocomputing, Senior PC for several prestigious AI conferences, and Reviewer for Cell- and Nature-serials journals. He has been recognized as a Rising Star in Brain–Computer Intelligence in China (2025), the World’s Top 2% Most-Cited Scientists by Stanford University (2024-2026), Beijing Young BAAI Scholar (2026), the PolyU Presidential Young Scholar (2024), Young Innovative Researcher Award (2026).
 </p>
 </div>
 
