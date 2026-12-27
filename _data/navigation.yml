@@ -1,19 +1,5 @@
-# The following is the order of the links in the header of the website.
-#
-# Changing the order here will adjust the order and you can also add additional
-# links. Removing a link prevents it from showing in the header, but does not
-# prevent it from being included in the site.
-
 main:
-  - title: "About me"
-    url: /about/
-    
-  - title: "Publication"
-    url: /publications/
-    
-  - title: "Openings for 2027 Intake (Updated 2026 July)"
+  - title: "About"
+    url: /
+  - title: "Openings"
     url: /hiring/
-
-  
- 
- 
