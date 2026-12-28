@@ -679,3 +679,32 @@ header nav#menu a{white-space:nowrap}
  .spotlight .feature-controls:not([hidden]){display:none}
  .spotlight[data-ready] .feature{grid-area:auto;visibility:visible;break-inside:avoid}
 }
+
+/* Keep the research result and its significance legible at the same scale. */
+.featuretext p{max-width:425px;font-size:14.5px;color:#dee9e8;line-height:1.44}
+.featuretext p strong{display:block;margin-top:6px;font-weight:520;color:#fff5e6}
+.featuretext h2{font-size:clamp(25px,2.32vw,31px);margin-block:10px}
+.featuretext .actions{padding-top:16px}
+.feature-controls:not([hidden]){left:clamp(264px,34%,315px)}
+.field-scene{position:absolute;right:0;top:0;z-index:-1;overflow:hidden;height:100%;aspect-ratio:1.45;max-width:48%;mask-image:linear-gradient(90deg,transparent,black 44%)}
+.field-scene img{position:absolute;width:100%;height:172%;top:-57%;object-fit:cover;object-position:60% 89%;mask-image:none}
+@media(min-width:651px) and (max-width:1060px){
+ .featuretext p{font-size:14px}
+ .featuretext .actions{gap:14px}
+ .featuretext .link{font-size:13px}
+ .feature-controls:not([hidden]){left:246px}
+ .feature.learning img{object-position:60% center}
+}
+@media(max-width:650px){
+ .featuretext h2{font-size:clamp(22px,6.35vw,25px);margin-block:7px 10px}
+ .featuretext p{font-size:14px;max-width:none}
+ .feature-controls:not([hidden]){left:8px}
+ .field-scene{position:relative;height:clamp(150px,45vw,190px);margin-left:auto;width:auto;max-width:100%;mask-image:linear-gradient(180deg,black 85%,transparent),linear-gradient(90deg,transparent,black 38%);mask-composite:intersect}
+ .featuretext .actions{gap:16px}
+}
+.featuretext p,.featuretext p strong{text-wrap:balance}
+@media(min-width:651px) and (max-width:1160px){
+ .field-scene{mask-image:linear-gradient(90deg,transparent 3%,black 46%)}
+ .field-scene::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 55% 35% at 17% 89%,#0b272fdf,transparent)}
+ .feature-controls .position,.feature-controls button{filter:drop-shadow(0 1px 2px #061619)}
+}
